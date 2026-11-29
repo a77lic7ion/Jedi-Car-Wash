@@ -1,0 +1,6 @@
+{
+  "name": "Jedi Car Care",
+  "description": "Resident car wash booking website with digital loyalty card, admin calendar scheduler, user management, and cash earnings ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
